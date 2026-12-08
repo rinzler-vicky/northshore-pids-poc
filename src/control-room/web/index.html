@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Perimeter control room</title>
+		<link rel="icon" href="data:," />
+		<link rel="stylesheet" href="styles.css" />
+		<script type="module" src="app.js"></script>
+	</head>
+	<body>
+		<header class="status-bar" id="status-bar" aria-label="Site status"></header>
+		<div class="banner" id="banner" role="alert" hidden></div>
+		<main class="layout">
+			<section class="panel map-panel" aria-label="Perimeter map">
+				<div class="map" id="map"></div>
+				<ul class="legend" id="legend" aria-label="Map legend"></ul>
+			</section>
+			<section class="panel queue-panel" aria-labelledby="queue-title">
+				<h2 class="panel__title" id="queue-title">Needs attention</h2>
+				<div class="queue" id="queue"></div>
+			</section>
+			<section class="panel detail-panel" aria-label="Selected incident" aria-live="polite">
+				<div class="detail" id="detail"></div>
+			</section>
+		</main>
+	</body>
+</html>

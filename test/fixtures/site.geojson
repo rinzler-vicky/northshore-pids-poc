@@ -1,0 +1,706 @@
+{
+	"type": "FeatureCollection",
+	"features": [
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.7],
+					[72.55, 21.700898]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z01",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "1",
+				"camera": "C1"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.700898],
+					[72.55, 21.701797]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z02",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "2",
+				"camera": "C1"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.701797],
+					[72.55, 21.702695]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z03",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "3",
+				"camera": "C2"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.702695],
+					[72.55, 21.703593]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z04",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "4",
+				"camera": "C2"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.703593],
+					[72.55, 21.704492]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z05",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "5",
+				"camera": "C2"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.704492],
+					[72.55, 21.70539]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z06",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "6",
+				"camera": "C2"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.70539],
+					[72.55, 21.706288]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z07",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "7",
+				"camera": "C3"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.706288],
+					[72.55, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z08",
+				"side": "west",
+				"controller": "A",
+				"controller_ref": "8",
+				"camera": "C3"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.55, 21.707186],
+					[72.550967, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z09",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "9",
+				"camera": null
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.550967, 21.707186],
+					[72.551934, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z10",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "10",
+				"camera": "C4"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.551934, 21.707186],
+					[72.5529, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z11",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "11",
+				"camera": "C4"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.5529, 21.707186],
+					[72.553867, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z12",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "12",
+				"camera": "C4"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.553867, 21.707186],
+					[72.554834, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z13",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "13",
+				"camera": "C4"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.554834, 21.707186],
+					[72.555801, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z14",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "14",
+				"camera": "C5"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.555801, 21.707186],
+					[72.556768, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z15",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "15",
+				"camera": "C5"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.556768, 21.707186],
+					[72.557735, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z16",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "16",
+				"camera": "C5"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.557735, 21.707186],
+					[72.558701, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z17",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "17",
+				"camera": "C5"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.558701, 21.707186],
+					[72.559668, 21.707186]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z18",
+				"side": "north (sea-facing)",
+				"controller": "A",
+				"controller_ref": "18",
+				"camera": "C6"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.707186],
+					[72.559668, 21.706288]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z19",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-01",
+				"camera": "C6"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.706288],
+					[72.559668, 21.70539]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z20",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-02",
+				"camera": "C6"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.70539],
+					[72.559668, 21.704492]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z21",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-03",
+				"camera": "C6"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.704492],
+					[72.559668, 21.703593]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z22",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-04",
+				"camera": "C7"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.703593],
+					[72.559668, 21.702695]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z23",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-05",
+				"camera": "C7"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.702695],
+					[72.559668, 21.701797]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z24",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-06",
+				"camera": "C7"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.701797],
+					[72.559668, 21.700898]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z25",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-07",
+				"camera": "C7"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.700898],
+					[72.559668, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z26",
+				"side": "east",
+				"controller": "B",
+				"controller_ref": "E-08",
+				"camera": "C7"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.559668, 21.7],
+					[72.558057, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z27",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "27",
+				"camera": "C8"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.558057, 21.7],
+					[72.556446, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z28",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "28",
+				"camera": "C8"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.556446, 21.7],
+					[72.554834, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z29",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "29",
+				"camera": "C8"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.554834, 21.7],
+					[72.553223, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z30",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "30",
+				"camera": "C8"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.553223, 21.7],
+					[72.551611, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z31",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "31",
+				"camera": "C1"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.551611, 21.7],
+					[72.55, 21.7]
+				]
+			},
+			"properties": {
+				"kind": "fence_zone",
+				"zone": "Z32",
+				"side": "south",
+				"controller": "A",
+				"controller_ref": "32",
+				"camera": "C1"
+			}
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.55058, 21.700539] },
+			"properties": { "kind": "camera", "id": "C1", "type": "PTZ", "covers": ["Z31", "Z32", "Z01", "Z02"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.550387, 21.704042] },
+			"properties": { "kind": "camera", "id": "C2", "type": "PTZ", "covers": ["Z03", "Z04", "Z05", "Z06"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.550387, 21.706827] },
+			"properties": { "kind": "camera", "id": "C3", "type": "PTZ", "covers": ["Z07", "Z08"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.552417, 21.706827] },
+			"properties": { "kind": "camera", "id": "C4", "type": "PTZ", "covers": ["Z10", "Z11", "Z12", "Z13"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.555318, 21.706827] },
+			"properties": { "kind": "camera", "id": "C5", "type": "PTZ", "covers": ["Z14", "Z15", "Z16", "Z17"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.559185, 21.706288] },
+			"properties": { "kind": "camera", "id": "C6", "type": "PTZ", "covers": ["Z18", "Z19", "Z20", "Z21"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.559282, 21.702695] },
+			"properties": { "kind": "camera", "id": "C7", "type": "PTZ", "covers": ["Z22", "Z23", "Z24", "Z25", "Z26"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.554351, 21.700359] },
+			"properties": { "kind": "camera", "id": "C8", "type": "PTZ", "covers": ["Z27", "Z28", "Z29", "Z30"] }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.55, 21.7] },
+			"properties": { "kind": "gate", "name": "Main gate" }
+		},
+		{
+			"type": "Feature",
+			"geometry": { "type": "Point", "coordinates": [72.559668, 21.705839] },
+			"properties": { "kind": "gate", "name": "Service gate" }
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[72.554641, 21.707007],
+						[72.557541, 21.707007],
+						[72.557541, 21.706827],
+						[72.554641, 21.706827],
+						[72.554641, 21.707007]
+					]
+				]
+			},
+			"properties": { "kind": "tree_line" }
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "LineString",
+				"coordinates": [
+					[72.548066, 21.707905],
+					[72.561602, 21.708085]
+				]
+			},
+			"properties": { "kind": "coastline", "name": "Gulf shore" }
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[72.55058, 21.700719],
+						[72.551547, 21.700719],
+						[72.551547, 21.701437],
+						[72.55058, 21.701437],
+						[72.55058, 21.700719]
+					]
+				]
+			},
+			"properties": { "kind": "building", "name": "Control room" }
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[72.5529, 21.702695],
+						[72.555801, 21.702695],
+						[72.555801, 21.704941],
+						[72.5529, 21.704941],
+						[72.5529, 21.702695]
+					]
+				]
+			},
+			"properties": { "kind": "building", "name": "Process block A" }
+		},
+		{
+			"type": "Feature",
+			"geometry": {
+				"type": "Polygon",
+				"coordinates": [
+					[
+						[72.556574, 21.703593],
+						[72.558701, 21.703593],
+						[72.558701, 21.706288],
+						[72.556574, 21.706288],
+						[72.556574, 21.703593]
+					]
+				]
+			},
+			"properties": { "kind": "building", "name": "Tank farm" }
+		}
+	]
+}

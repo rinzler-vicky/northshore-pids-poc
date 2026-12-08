@@ -1,0 +1,98 @@
+{
+	"strongAlarmLevel": {
+		"description": "Alarm level (0-100; controller B intensity x100) at or above which a hit counts as strong. Both recorded intrusions hit 72-90; wind alarms sit at 30-65.",
+		"value": 70
+	},
+	"signatureMinStrongAlarms": {
+		"description": "Strong hits on one zone that make the 'someone is working on the fence' pattern. Both recorded intrusions had 5.",
+		"value": 3
+	},
+	"signatureMaxGapSeconds": {
+		"description": "Longest gap between strong hits for them to count as one sustained attack. Intrusions hit every 7-8 s; monkeys every ~35 s.",
+		"value": 15
+	},
+	"weakAlarmLevel": {
+		"description": "Level below which a lone alarm with nothing on camera is recorded as background noise rather than sent for review. The recorded nights hold 217 such alarms at level 5-35; every monkey visit and both intrusions were at 40 or above.",
+		"value": 40
+	},
+	"caseQuietSeconds": {
+		"description": "Site seconds without a new alarm after which an incident is considered over and gets its final update.",
+		"value": 60
+	},
+	"assessSeconds": {
+		"description": "Site seconds the engine may spend gathering evidence before it must send the incident; anything still unexplained then goes to the operator for review.",
+		"value": 45
+	},
+	"patrolWindowSeconds": {
+		"description": "A guard tag heard this many site seconds before or after an alarm explains it as a patrol.",
+		"value": 90
+	},
+	"patrolMaxZonesAway": {
+		"description": "How many zones from the alarm a tag reader may be and still explain it (readers reach about 50 m, zones are about 100 m).",
+		"value": 1
+	},
+	"stormWindowSeconds": {
+		"description": "Window around an alarm in which other zones alarming point to weather.",
+		"value": 120
+	},
+	"stormOtherZones": {
+		"description": "Other zones alarming inside the storm window for the fence as a whole to count as weather-driven.",
+		"value": 3
+	},
+	"stormGustKmh": {
+		"description": "Gust speed at or above which the weather alone can shake the fence into alarm.",
+		"value": 40
+	},
+	"stormRainMmPerHour": {
+		"description": "Rain rate at or above which the weather alone can set the fence off.",
+		"value": 4
+	},
+	"cameraReadings": {
+		"description": "Consecutive camera readings taken before a verdict. One reading is not enough: monkeys read 'person' about one frame in four, so five frames would still call a monkey a person about one time in ten.",
+		"value": 7
+	},
+	"cameraQuickReadings": {
+		"description": "Camera readings taken for a weak alarm when every frame so far is empty. Keeps the camera free in wind, when four zones share one camera; the look runs its full length as soon as a frame shows something.",
+		"value": 3
+	},
+	"cameraWindowSeconds": {
+		"description": "Site seconds a camera may spend on one alarm before giving up with what it has. Readings arrive every 3 s.",
+		"value": 32
+	},
+	"cameraTaskMaxAgeSeconds": {
+		"description": "Site seconds after which a queued camera request is too old to be worth pointing the camera for.",
+		"value": 45
+	},
+	"personShare": {
+		"description": "Share of camera readings that must say 'person' for the verdict to be a person. The recorded intruders read 'person' on every frame.",
+		"value": 0.6
+	},
+	"personMinConfidence": {
+		"description": "Confidence a 'person' reading needs to count. At night in wind the recorded intruders read 0.57-0.60, so this is far below daytime values.",
+		"value": 0.4
+	},
+	"animalShare": {
+		"description": "Share of camera readings that must say 'animal' for the verdict to be an animal. Monkeys read 'animal' on about three frames in four.",
+		"value": 0.5
+	},
+	"animalMinConfidence": {
+		"description": "Confidence an 'animal' reading needs to count. Real animals read 0.60-0.90; an empty fence flickers 'animal' at 0.00-0.24.",
+		"value": 0.45
+	},
+	"animalNearbySeconds": {
+		"description": "How long after the camera confirmed an animal on a zone its neighbours' alarms are put down to the same animals. The ten tree-line visits in the recorded nights each lasted 3-4 minutes.",
+		"value": 240
+	},
+	"animalNearbyZones": {
+		"description": "How many zones away a camera-confirmed animal still explains an alarm. Every recorded visit wandered between Z14, Z15 and Z16, at most two zones apart.",
+		"value": 2
+	},
+	"heartbeatSilenceSeconds": {
+		"description": "Site seconds without a controller heartbeat (normally every 10 s) before the controller's zones are reported as not monitored.",
+		"value": 35
+	},
+	"faultAlarmLinkSeconds": {
+		"description": "If a zone alarmed this many site seconds before it stopped reporting healthy, the fault is treated as possible tampering rather than a plain sensor fault.",
+		"value": 120
+	}
+}

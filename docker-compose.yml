@@ -1,0 +1,11 @@
+# Local run: `docker compose up --build`, with SANDBOX_URL, INCIDENT_SINK_URL and PORT in .env.
+services:
+    control-room:
+        build: .
+        environment:
+            SANDBOX_URL: ${SANDBOX_URL}
+            INCIDENT_SINK_URL: ${INCIDENT_SINK_URL}
+            PORT: ${PORT}
+        ports:
+            - "${PORT}:${PORT}"
+        restart: unless-stopped
